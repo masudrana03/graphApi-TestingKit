@@ -1,4 +1,4 @@
-# GraphApi-TestingKite
+# GraphApi-TestingKit
 
 A Laravel sandbox for testing Meta (Facebook & Instagram) Graph API integrations, plus Slack and transactional email (Resend, Postmark) services.
 
